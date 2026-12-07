@@ -2,7 +2,7 @@
 
 A clean, production-grade full-stack cold-emailing workflow built for the **Proofr Founding Full-Stack Tech Internship Assignment** (`mpped.com`-inspired workflow tailored for Indian startups).
 
-- **Live Demo URL:** `https://proofr-cold-email-tool.vercel.app` *(update once Vercel deploy completes)*
+- **Live Demo URL:** [https://proofr-cold-email-tool-fawn.vercel.app](https://proofr-cold-email-tool-fawn.vercel.app)
 - **Public Methodology Google Doc:** `<ADD_PUBLIC_GOOGLE_DOC_LINK_HERE>` *(source draft available in [`METHODOLOGY.md`](./METHODOLOGY.md))*
 - **GitHub Repository:** `https://github.com/danimadhavapuri/proofr-cold-email-tool`
 
