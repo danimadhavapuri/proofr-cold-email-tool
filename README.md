@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Proofr Reach — Mapped-Style Cold-Emailing Tool for Indian Startups
 
-## Getting Started
+A clean, production-grade full-stack cold-emailing workflow built for the **Proofr Founding Full-Stack Tech Internship Assignment** (`mpped.com`-inspired workflow tailored for Indian startups).
 
-First, run the development server:
+- **Live Demo URL:** `https://proofr-cold-email-tool.vercel.app` *(update once Vercel deploy completes)*
+- **Public Methodology Google Doc:** `<ADD_PUBLIC_GOOGLE_DOC_LINK_HERE>` *(source draft available in [`METHODOLOGY.md`](./METHODOLOGY.md))*
+- **GitHub Repository:** `https://github.com/danimadhavapuri/proofr-cold-email-tool`
+
+---
+
+## Core 5-Step Workflow
+
+1. **Your Background (`/profile`)** — Drag-and-drop a `.pdf` / `.txt` / `.json` resume (or paste resume text) parsed on the backend via `/api/parse-cv`, or click **"Load Demo Candidate Profile"** for instant 1-click testing. Review and edit extracted facts across Education, Past Companies & Projects, Skills & Tech Stack, Interests & Domains, Target Roles, and Quantified Proof Points.
+2. **Indian Startup Pool (`/startups`)** — Explore a self-sourced, curated dataset (`data/indian_startups.json`) of **25 real, high-growth Indian startups** across AI, DevTools, Fintech, SaaS, Consumer Tech, and Healthtech with search and Sector/Stage/City filters.
+3. **Matched Founders (`/matches`)** — Deterministic multi-signal ranking engine with transparent match scores, **"Why Relevant to You"** highlight pills, and a slide-over **Founder Profile View** showing full founder background and score breakdown.
+4. **Email Studio (`/compose`)** — Generates concise (<130 words) cold emails strictly grounded in real common ground across three selectable angles (**Builder / Product**, **Shared Background**, **Short & Direct**), with editable subject/body, `mailto:` preview, and **"Send Test Email to Myself"**.
+5. **Outreach Tracker (`/tracker`)** — Pipeline KPI cards, status dropdown (`Drafted`, `Test Sent`, `Replied`, `Interview Scheduled`, `Follow-up`), inline editable notes, email inspector modal, and one-click CSV export.
+
+---
+
+## Tech Stack & Zero-Paid-API Architecture
+
+- **Frontend:** Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, Lucide React
+- **Backend API Routes:**
+  - `POST /api/parse-cv` — `unpdf` serverless PDF text extraction + deterministic regex/dictionary parser (`lib/cvParser.ts`)
+  - `GET | POST /api/profile` — candidate profile state persistence
+  - `GET /api/startups` — filterable 25-startup dataset
+  - `GET | POST /api/match` — custom deterministic TF-IDF cosine + weighted overlap scoring (`lib/matcher.ts`)
+  - `POST /api/generate-email` — grounded cold-email generator (`lib/emailGenerator.ts`)
+  - `POST /api/test-email` — `Nodemailer` + Ethereal SMTP sandbox (with automatic simulated SMTP receipt fallback)
+  - `GET | POST | PATCH | DELETE /api/outreach` — outreach tracker CRUD
+- **Persistence:** Curated JSON dataset (`data/indian_startups.json`) + dual-layer `localStorage` & server JSON sync (`data/outreach_store.json` locally, `/tmp/proofr_outreach_store.json` fallback on read-only serverless environments like Vercel)
+- **Zero Paid API Keys:** Runs completely without OpenAI, Anthropic, Hunter.io, or Apollo keys.
+
+---
+
+## Safety Guardrails
+
+- **Zero Real Outreach:** Real founders are never contacted by this tool.
+- **API-Level Domain Blocking:** `/api/test-email` explicitly rejects any recipient email matching a startup's domain and only permits test sends to the candidate's own test address.
+- **Pattern-Only Reference:** `public_email_pattern` entries in `data/indian_startups.json` are clearly labeled as demonstration patterns only.
+
+---
+
+## Local Setup & Verification
 
 ```bash
+# 1. Install dependencies
+npm install
+
+# 2. Start the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# 3. Verify lint & production build
+npm run lint
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open `http://localhost:3000` in your browser.

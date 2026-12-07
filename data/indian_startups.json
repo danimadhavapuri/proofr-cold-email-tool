@@ -1,0 +1,1007 @@
+[
+  {
+    "id": "sarvam-ai",
+    "company_name": "Sarvam AI",
+    "sector": "AI",
+    "stage": "Series A",
+    "hq_city": "Bengaluru",
+    "website": "https://www.sarvam.ai",
+    "what_they_build": "Full-stack sovereign generative AI platform and Indic foundation models tailored for Indian enterprises and voice-first workflows.",
+    "founder_name": "Vivek Raghavan",
+    "founder_role": "Co-Founder",
+    "founder_bio": "Deep-tech builder and former Chief AI Mentor at AI4Bharat who spent over a decade scaling Aadhaar biometric systems and open-source Indic speech/LLM infrastructure.",
+    "founder_education": [
+      "IIT Delhi (B.Tech Electrical Engineering)",
+      "Carnegie Mellon University (MS & PhD Electrical and Computer Engineering)"
+    ],
+    "founder_past_companies": [
+      "AI4Bharat",
+      "EkStep Foundation",
+      "UIDAI (Aadhaar)",
+      "Magma Design Automation"
+    ],
+    "founder_interests": [
+      "Foundation Models",
+      "Voice AI",
+      "Indic NLP",
+      "AI Infrastructure",
+      "Open Source AI",
+      "Developer Platforms"
+    ],
+    "tags": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "Distributed Systems",
+      "Speech Recognition",
+      "Transformers",
+      "AI Agents",
+      "Inference Optimization",
+      "TypeScript",
+      "APIs"
+    ],
+    "public_email_pattern": "first@sarvam.ai (pattern/demo only — never real outreach)",
+    "source_note": "Public company website, AI4Bharat & TechCrunch/Inc42 public profiles"
+  },
+  {
+    "id": "krutrim",
+    "company_name": "Krutrim",
+    "sector": "AI",
+    "stage": "Growth",
+    "hq_city": "Bengaluru",
+    "website": "https://www.olakrutrim.com",
+    "what_they_build": "India's AI cloud, custom silicon initiatives, and multilingual large language models optimized for developer APIs and consumer assistants.",
+    "founder_name": "Bhavish Aggarwal",
+    "founder_role": "Founder & CEO",
+    "founder_bio": "Serial entrepreneur behind Ola and Ola Electric, focused on building India-first deep-tech infrastructure spanning AI cloud compute, models, and developer tooling.",
+    "founder_education": [
+      "IIT Bombay (B.Tech Computer Science and Engineering)"
+    ],
+    "founder_past_companies": [
+      "Microsoft Research India",
+      "Ola Cabs",
+      "Ola Electric"
+    ],
+    "founder_interests": [
+      "AI Infrastructure",
+      "Cloud Compute",
+      "Consumer AI",
+      "Foundation Models",
+      "Deep Tech",
+      "Full-Stack Engineering"
+    ],
+    "tags": [
+      "Python",
+      "Kubernetes",
+      "Cloud Infrastructure",
+      "LLMs",
+      "GPU Clusters",
+      "Next.js",
+      "TypeScript",
+      "APIs",
+      "Microservices"
+    ],
+    "public_email_pattern": "first.last@olakrutrim.com (pattern/demo only — never real outreach)",
+    "source_note": "Public press releases, IIT Bombay alumni records & company site"
+  },
+  {
+    "id": "composio",
+    "company_name": "Composio",
+    "sector": "AI",
+    "stage": "Seed",
+    "hq_city": "Bengaluru",
+    "website": "https://composio.dev",
+    "what_they_build": "Developer integration layer enabling AI agents and LLMs to authenticate and execute reliable tool calls across 250+ SaaS apps.",
+    "founder_name": "Soham Ganatra",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "Repeat founder and systems engineer building tooling for autonomous AI agents, OAuth workflows, and reliable developer SDKs.",
+    "founder_education": [
+      "IIT Bombay (B.Tech)"
+    ],
+    "founder_past_companies": [
+      "Rubrik",
+      "Tower Research Capital",
+      "OpenOS"
+    ],
+    "founder_interests": [
+      "AI Agents",
+      "Developer Tools",
+      "Tool Use & Function Calling",
+      "Workflow Automation",
+      "Open Source",
+      "SDK Design"
+    ],
+    "tags": [
+      "TypeScript",
+      "Python",
+      "Next.js",
+      "Node.js",
+      "AI Agents",
+      "OAuth",
+      "REST APIs",
+      "RAG",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "public_email_pattern": "first@composio.dev (pattern/demo only — never real outreach)",
+    "source_note": "Composio public docs, GitHub org & YC/Elevation announcements"
+  },
+  {
+    "id": "sprinto",
+    "company_name": "Sprinto",
+    "sector": "SaaS",
+    "stage": "Series B",
+    "hq_city": "Bengaluru",
+    "website": "https://sprinto.com",
+    "what_they_build": "Automated security compliance and risk management SaaS helping cloud companies achieve SOC 2, ISO 27001, and GDPR readiness continuously.",
+    "founder_name": "Girish Redekar",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "Second-time B2B SaaS founder who previously co-founded Recruiterbox and built workflow automation products for global cloud engineering teams.",
+    "founder_education": [
+      "NIT Nagpur (VNIT) — Computer Science"
+    ],
+    "founder_past_companies": [
+      "Recruiterbox",
+      "Persistent Systems"
+    ],
+    "founder_interests": [
+      "B2B SaaS",
+      "Workflow Automation",
+      "Security Engineering",
+      "Cloud Compliance",
+      "Product-Led Growth"
+    ],
+    "tags": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "PostgreSQL",
+      "GraphQL",
+      "Kubernetes",
+      "SaaS",
+      "Automation",
+      "APIs"
+    ],
+    "public_email_pattern": "first@sprinto.com (pattern/demo only — never real outreach)",
+    "source_note": "Sprinto public leadership page & Accel/Elevation press coverage"
+  },
+  {
+    "id": "razorpay",
+    "company_name": "Razorpay",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "hq_city": "Bengaluru",
+    "website": "https://razorpay.com",
+    "what_they_build": "Full-stack payments, business banking (RazorpayX), and checkout infrastructure powering millions of Indian internet businesses.",
+    "founder_name": "Harshil Mathur",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "IIT Roorkee graduate and Y Combinator alum who built Razorpay from a developer-first payment gateway into India's leading B2B fintech stack.",
+    "founder_education": [
+      "IIT Roorkee (B.Tech)"
+    ],
+    "founder_past_companies": [
+      "Schlumberger",
+      "Y Combinator W15"
+    ],
+    "founder_interests": [
+      "Fintech Infrastructure",
+      "Developer Experience",
+      "Payments",
+      "Distributed Systems",
+      "AI in Fintech",
+      "APIs"
+    ],
+    "tags": [
+      "Go",
+      "Node.js",
+      "React",
+      "TypeScript",
+      "Kubernetes",
+      "Distributed Systems",
+      "MySQL",
+      "Redis",
+      "APIs",
+      "Microservices"
+    ],
+    "public_email_pattern": "first.last@razorpay.com (pattern/demo only — never real outreach)",
+    "source_note": "Razorpay engineering blog & YC company directory"
+  },
+  {
+    "id": "zepto",
+    "company_name": "Zepto",
+    "sector": "Consumer Tech",
+    "stage": "Growth",
+    "hq_city": "Mumbai",
+    "website": "https://www.zeptonow.com",
+    "what_they_build": "10-minute quick-commerce platform combining hyperlocal dark-store logistics, real-time inventory prediction, and high-frequency consumer mobile apps.",
+    "founder_name": "Aadit Palicha",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "Young consumer-tech builder who left Stanford CS to scale hyperlocal logistics, real-time dispatch optimization, and rapid consumer product execution in India.",
+    "founder_education": [
+      "Stanford University (Computer Science)"
+    ],
+    "founder_past_companies": [
+      "GoPool",
+      "Kiranakart",
+      "Y Combinator"
+    ],
+    "founder_interests": [
+      "Consumer Tech",
+      "Hyperlocal Logistics",
+      "High-Velocity Product Execution",
+      "Demand Forecasting",
+      "Mobile UX"
+    ],
+    "tags": [
+      "React",
+      "Next.js",
+      "Go",
+      "Python",
+      "PostgreSQL",
+      "Kafka",
+      "Real-time Systems",
+      "Machine Learning",
+      "TypeScript"
+    ],
+    "public_email_pattern": "first@zeptonow.com (pattern/demo only — never real outreach)",
+    "source_note": "Public media interviews & YC/Nexus Venture Partners coverage"
+  },
+  {
+    "id": "postman",
+    "company_name": "Postman",
+    "sector": "DevTools",
+    "stage": "Growth",
+    "hq_city": "Bengaluru",
+    "website": "https://www.postman.com",
+    "what_they_build": "Global API platform used by over 30 million developers to design, test, document, and collaborate on APIs and AI agent workflows.",
+    "founder_name": "Abhinav Asthana",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "BITS Pilani alumnus who turned a Chrome side-project into the world's standard API collaboration platform for software engineers.",
+    "founder_education": [
+      "BITS Pilani (B.E. Electrical and Electronics)"
+    ],
+    "founder_past_companies": [
+      "Yahoo!",
+      "TeliportMe"
+    ],
+    "founder_interests": [
+      "Developer Tools",
+      "API Ecosystems",
+      "Browser & Desktop Engineering",
+      "Product-Led Growth",
+      "AI Developer Workflows"
+    ],
+    "tags": [
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "React",
+      "Electron",
+      "APIs",
+      "GraphQL",
+      "Microservices",
+      "Testing",
+      "Developer Tools"
+    ],
+    "public_email_pattern": "first@postman.com (pattern/demo only — never real outreach)",
+    "source_note": "Postman leadership bio & BITS Pilani public profiles"
+  },
+  {
+    "id": "browserstack",
+    "company_name": "BrowserStack",
+    "sector": "DevTools",
+    "stage": "Growth",
+    "hq_city": "Mumbai",
+    "website": "https://www.browserstack.com",
+    "what_they_build": "Cloud web and mobile testing infrastructure giving engineering teams instant access to 20,000+ real devices and browsers.",
+    "founder_name": "Ritesh Arora",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "IIT Bombay Computer Science graduate who bootstrapped BrowserStack to profitability before scaling it into a global developer testing leader.",
+    "founder_education": [
+      "IIT Bombay (B.Tech Computer Science)"
+    ],
+    "founder_past_companies": [
+      "Quark",
+      "DownTown"
+    ],
+    "founder_interests": [
+      "Developer Infrastructure",
+      "Automated Testing",
+      "Browser Virtualization",
+      "Bootstrapped-to-Scale SaaS",
+      "AI QA Agents"
+    ],
+    "tags": [
+      "Node.js",
+      "TypeScript",
+      "Ruby",
+      "Go",
+      "Kubernetes",
+      "Playwright",
+      "Selenium",
+      "WebRTC",
+      "CI/CD",
+      "Cloud Infrastructure"
+    ],
+    "public_email_pattern": "first@browserstack.com (pattern/demo only — never real outreach)",
+    "source_note": "BrowserStack about page & IIT Bombay public alumni features"
+  },
+  {
+    "id": "hasura",
+    "company_name": "Hasura",
+    "sector": "DevTools",
+    "stage": "Series B",
+    "hq_city": "Bengaluru",
+    "website": "https://hasura.io",
+    "what_they_build": "Instant GraphQL and semantic data API layer (PromptQL) connecting databases and AI agents with fine-grained authorization.",
+    "founder_name": "Tanmai Gopal",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "IIT Madras CS alumnus and educator who built Hasura to eliminate boilerplate backend API work and bridge databases with generative AI.",
+    "founder_education": [
+      "IIT Madras (B.Tech & M.Tech Computer Science)"
+    ],
+    "founder_past_companies": [
+      "34Cross",
+      "IMAD (Online CS Education)"
+    ],
+    "founder_interests": [
+      "Databases",
+      "GraphQL",
+      "Developer Experience",
+      "AI Data Access",
+      "Compilers & Query Engines",
+      "Open Source"
+    ],
+    "tags": [
+      "GraphQL",
+      "PostgreSQL",
+      "TypeScript",
+      "Haskell",
+      "Rust",
+      "React",
+      "Next.js",
+      "RAG",
+      "Vector Databases",
+      "APIs"
+    ],
+    "public_email_pattern": "first@hasura.io (pattern/demo only — never real outreach)",
+    "source_note": "Hasura blog, GitHub & Lightspeed/Greenoaks announcements"
+  },
+  {
+    "id": "yellow-ai",
+    "company_name": "Yellow.ai",
+    "sector": "AI",
+    "stage": "Series B",
+    "hq_city": "Bengaluru",
+    "website": "https://yellow.ai",
+    "what_they_build": "Enterprise agentic AI platform automating customer support and employee workflows across 35+ voice and chat channels.",
+    "founder_name": "Raghu Ravinutala",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "NIT Surathkal graduate and former Broadcom/Texas Instruments engineer building multi-LLM enterprise conversational agents.",
+    "founder_education": [
+      "NIT Surathkal (B.Tech Electronics and Communications)"
+    ],
+    "founder_past_companies": [
+      "Broadcom",
+      "Texas Instruments",
+      "Myntra"
+    ],
+    "founder_interests": [
+      "Enterprise AI Agents",
+      "Conversational AI",
+      "Voice Bots",
+      "Workflow Automation",
+      "NLP"
+    ],
+    "tags": [
+      "Python",
+      "Node.js",
+      "LLMs",
+      "NLP",
+      "React",
+      "TypeScript",
+      "Kubernetes",
+      "RAG",
+      "AI Workflows",
+      "WebSockets"
+    ],
+    "public_email_pattern": "first@yellow.ai (pattern/demo only — never real outreach)",
+    "source_note": "Yellow.ai official site & Lightspeed/WestBridge public releases"
+  },
+  {
+    "id": "rocketlane",
+    "company_name": "Rocketlane",
+    "sector": "SaaS",
+    "stage": "Series B",
+    "hq_city": "Chennai",
+    "website": "https://www.rocketlane.com",
+    "what_they_build": "Purpose-built client onboarding, professional services automation (PSA), and AI-assisted project delivery workspace for B2B teams.",
+    "founder_name": "Srikrishnan Ganesan",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "Repeat SaaS founder who previously built Konotor (acquired by Freshworks) and champions craft-focused B2B product design from Chennai.",
+    "founder_education": [
+      "College of Engineering Guindy (Anna University)"
+    ],
+    "founder_past_companies": [
+      "Freshworks",
+      "Konotor",
+      "Oracle"
+    ],
+    "founder_interests": [
+      "B2B SaaS",
+      "UI/UX Craft",
+      "Customer Onboarding",
+      "AI Workflow Copilots",
+      "SaaS Product Design"
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "Java",
+      "Spring Boot",
+      "Next.js",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "AI Copilots",
+      "SaaS"
+    ],
+    "public_email_pattern": "first@rocketlane.com (pattern/demo only — never real outreach)",
+    "source_note": "Rocketlane team page & Matrix/8VC public announcements"
+  },
+  {
+    "id": "toplyne",
+    "company_name": "Toplyne",
+    "sector": "AI",
+    "stage": "Series A",
+    "hq_city": "Bengaluru",
+    "website": "https://www.toplyne.io",
+    "what_they_build": "Headless behavioral AI platform helping consumer and SaaS growth teams identify high-intent users and automate monetization workflows.",
+    "founder_name": "Rishen Kapoor",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "Former Sequoia India investor and IIT Delhi graduate building machine learning pipelines over product usage telemetry for PLG companies.",
+    "founder_education": [
+      "IIT Delhi (B.Tech)"
+    ],
+    "founder_past_companies": [
+      "Sequoia Capital India (Peak XV)",
+      "Bain & Company"
+    ],
+    "founder_interests": [
+      "Applied Machine Learning",
+      "Product-Led Growth",
+      "Data Pipelines",
+      "Outbound Automation",
+      "B2B SaaS"
+    ],
+    "tags": [
+      "Python",
+      "Machine Learning",
+      "TypeScript",
+      "React",
+      "Snowflake",
+      "PostgreSQL",
+      "FastAPI",
+      "Data Engineering",
+      "AI"
+    ],
+    "public_email_pattern": "first@toplyne.io (pattern/demo only — never real outreach)",
+    "source_note": "Toplyne site & Tiger Global / Peak XV public coverage"
+  },
+  {
+    "id": "ather-energy",
+    "company_name": "Ather Energy",
+    "sector": "Consumer Tech",
+    "stage": "Growth",
+    "hq_city": "Bengaluru",
+    "website": "https://www.atherenergy.com",
+    "what_they_build": "Connected electric two-wheelers powered by AtherStack, an in-house embedded OS, OTA telemetry platform, and charging grid.",
+    "founder_name": "Tarun Mehta",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "IIT Madras Engineering Design alum building India's vertically integrated EV hardware, battery intelligence, and connected dashboard software.",
+    "founder_education": [
+      "IIT Madras (B.Tech & M.Tech Engineering Design)"
+    ],
+    "founder_past_companies": [
+      "Ashok Leyland",
+      "IIT Madras Incubation Cell"
+    ],
+    "founder_interests": [
+      "Connected Vehicles",
+      "IoT Telemetry",
+      "Consumer Hardware + Software",
+      "Clean Tech",
+      "Full-Stack Product Engineering"
+    ],
+    "tags": [
+      "Python",
+      "Go",
+      "React",
+      "TypeScript",
+      "Embedded Linux",
+      "IoT",
+      "MQTT",
+      "AWS",
+      "Data Analytics"
+    ],
+    "public_email_pattern": "first@atherenergy.com (pattern/demo only — never real outreach)",
+    "source_note": "Ather Energy public disclosures & IIT Madras alumni spotlight"
+  },
+  {
+    "id": "groww",
+    "company_name": "Groww",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "hq_city": "Bengaluru",
+    "website": "https://groww.in",
+    "what_they_build": "Consumer investing and wealth-tech platform enabling millions of Indians to invest in stocks, mutual funds, F&O, and UPI payments.",
+    "founder_name": "Lalit Keshre",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "IIT Bombay alumnus and former Flipkart product leader obsessed with simplifying financial products through clean consumer UX and reliable infrastructure.",
+    "founder_education": [
+      "IIT Bombay (B.Tech & M.Tech)"
+    ],
+    "founder_past_companies": [
+      "Flipkart",
+      "Eduflix",
+      "Ittiam Systems"
+    ],
+    "founder_interests": [
+      "Consumer Fintech",
+      "Clean Product UX",
+      "High-Scale Financial Systems",
+      "Retail Investing",
+      "Mobile Engineering"
+    ],
+    "tags": [
+      "Java",
+      "Spring Boot",
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Kafka",
+      "PostgreSQL",
+      "Redis",
+      "Microservices"
+    ],
+    "public_email_pattern": "first.last@groww.in (pattern/demo only — never real outreach)",
+    "source_note": "Groww leadership page & public Peak XV / YC interviews"
+  },
+  {
+    "id": "ultrahuman",
+    "company_name": "Ultrahuman",
+    "sector": "Healthtech",
+    "stage": "Series B",
+    "hq_city": "Bengaluru",
+    "website": "https://www.ultrahuman.com",
+    "what_they_build": "Metabolic health ecosystem combining the Ultrahuman Ring AIR wearable, continuous glucose biomarkers, and personalized AI health insights.",
+    "founder_name": "Mohit Kumar",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "Former Runnr co-founder (acquired by Zomato) building global consumer healthtech hardware and biomarker intelligence from Bengaluru.",
+    "founder_education": [
+      "NIT Allahabad (MNNIT)"
+    ],
+    "founder_past_companies": [
+      "Runnr",
+      "TinyOwl",
+      "Zomato"
+    ],
+    "founder_interests": [
+      "Consumer AI",
+      "Wearable Health Tech",
+      "Biomarker Analytics",
+      "Mobile Apps",
+      "Global D2C Distribution"
+    ],
+    "tags": [
+      "TypeScript",
+      "React Native",
+      "Python",
+      "Machine Learning",
+      "Node.js",
+      "BLE",
+      "PostgreSQL",
+      "AI Insights",
+      "AWS"
+    ],
+    "public_email_pattern": "first@ultrahuman.com (pattern/demo only — never real outreach)",
+    "source_note": "Ultrahuman site & Alpha Wave / Blume Ventures announcements"
+  },
+  {
+    "id": "khatabook",
+    "company_name": "Khatabook",
+    "sector": "Fintech",
+    "stage": "Series B",
+    "hq_city": "Bengaluru",
+    "website": "https://khatabook.com",
+    "what_they_build": "Digital ledger, invoicing, and working-capital fintech platform empowering millions of Indian MSMEs and neighborhood merchants.",
+    "founder_name": "Ravish Naresh",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "IIT Bombay alumnus who previously co-founded Housing.com and scaled Khatabook into India's most widely adopted merchant utility app.",
+    "founder_education": [
+      "IIT Bombay (B.Tech)"
+    ],
+    "founder_past_companies": [
+      "Housing.com",
+      "Kyte.ai"
+    ],
+    "founder_interests": [
+      "Bharat Tech & MSMEs",
+      "Fintech Distribution",
+      "Consumer-Grade B2B UX",
+      "Multilingual Products",
+      "Credit & Lending Tech"
+    ],
+    "tags": [
+      "React",
+      "Node.js",
+      "Python",
+      "TypeScript",
+      "PostgreSQL",
+      "AWS",
+      "Android",
+      "REST APIs",
+      "Microservices"
+    ],
+    "public_email_pattern": "first@khatabook.com (pattern/demo only — never real outreach)",
+    "source_note": "Khatabook official site & Sequoia/Tribe Capital coverage"
+  },
+  {
+    "id": "appsmith",
+    "company_name": "Appsmith",
+    "sector": "DevTools",
+    "stage": "Series B",
+    "hq_city": "Bengaluru",
+    "website": "https://www.appsmith.com",
+    "what_they_build": "Open-source low-code framework for engineers to rapidly build internal tools, admin panels, and AI-connected operations dashboards.",
+    "founder_name": "Abhishek Nayak",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "Open-source DevTools founder who built Appsmith into a 35k+ GitHub star platform used by engineering teams worldwide.",
+    "founder_education": [
+      "NIT Surathkal (B.Tech)"
+    ],
+    "founder_past_companies": [
+      "Moolya",
+      "CreditVidya",
+      "Aether"
+    ],
+    "founder_interests": [
+      "Open Source DevTools",
+      "Frontend Architecture",
+      "Low-Code Platforms",
+      "AI UI Generation",
+      "Developer Communities"
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "Java",
+      "Spring",
+      "MongoDB",
+      "Docker",
+      "REST APIs",
+      "GraphQL",
+      "Open Source"
+    ],
+    "public_email_pattern": "first@appsmith.com (pattern/demo only — never real outreach)",
+    "source_note": "Appsmith GitHub repo & Insight Partners / Accel announcements"
+  },
+  {
+    "id": "testsigma",
+    "company_name": "Testsigma",
+    "sector": "DevTools",
+    "stage": "Series A",
+    "hq_city": "Bengaluru",
+    "website": "https://testsigma.com",
+    "what_they_build": "Agentic AI-driven end-to-end test automation platform allowing teams to author and self-heal web, mobile, and API tests in plain English.",
+    "founder_name": "Rukmangada Kandyala",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "Engineering leader and former Freshworks architect building autonomous QA agents and natural-language test execution pipelines.",
+    "founder_education": [
+      "SV University / Computer Science & Engineering"
+    ],
+    "founder_past_companies": [
+      "Freshworks",
+      "Zoho",
+      "Dell"
+    ],
+    "founder_interests": [
+      "AI Agents for QA",
+      "Developer Productivity",
+      "Test Automation",
+      "Open Source",
+      "SaaS"
+    ],
+    "tags": [
+      "Java",
+      "TypeScript",
+      "React",
+      "Playwright",
+      "Selenium",
+      "LLMs",
+      "AI Agents",
+      "CI/CD",
+      "APIs"
+    ],
+    "public_email_pattern": "first@testsigma.com (pattern/demo only — never real outreach)",
+    "source_note": "Testsigma website & Accel/MassMutual Ventures public posts"
+  },
+  {
+    "id": "orange-health",
+    "company_name": "Orange Health Labs",
+    "sector": "Healthtech",
+    "stage": "Series B",
+    "hq_city": "Bengaluru",
+    "website": "https://www.orangehealth.in",
+    "what_they_build": "60-minute at-home diagnostic lab network powered by automated dispatch routing, digital pathology workflows, and consumer health reports.",
+    "founder_name": "Dhruv Gupta",
+    "founder_role": "Co-Founder",
+    "founder_bio": "Former Practo product and operations leader reimagining diagnostics in India around speed, clinical accuracy, and seamless consumer UX.",
+    "founder_education": [
+      "IIT Bombay (B.Tech)"
+    ],
+    "founder_past_companies": [
+      "Practo",
+      "McKinsey & Company"
+    ],
+    "founder_interests": [
+      "Healthtech Operations",
+      "Consumer UX",
+      "Logistics Optimization",
+      "AI Health Reports",
+      "Digital Diagnostics"
+    ],
+    "tags": [
+      "Python",
+      "React",
+      "Next.js",
+      "Node.js",
+      "PostgreSQL",
+      "AWS",
+      "TypeScript",
+      "Logistics",
+      "AI"
+    ],
+    "public_email_pattern": "first@orangehealth.in (pattern/demo only — never real outreach)",
+    "source_note": "Orange Health Labs site & YC / Accel / Bertelsmann coverage"
+  },
+  {
+    "id": "pristyn-care",
+    "company_name": "Pristyn Care",
+    "sector": "Healthtech",
+    "stage": "Growth",
+    "hq_city": "Delhi NCR",
+    "website": "https://www.pristyncare.com",
+    "what_they_build": "Full-stack surgical healthcare platform streamlining patient discovery, pre-op workflows, insurance approvals, and clinical coordination.",
+    "founder_name": "Harsimarbir Singh",
+    "founder_role": "Co-Founder",
+    "founder_bio": "Operator focused on digitizing secondary surgical care across 40+ Indian cities with automated care-coordination and fintech insurance workflows.",
+    "founder_education": [
+      "IIT Delhi"
+    ],
+    "founder_past_companies": [
+      "Urban Company (UrbanClap)",
+      "MobiKwik"
+    ],
+    "founder_interests": [
+      "Healthcare Workflows",
+      "Full-Stack Operations Tech",
+      "Patient Experience",
+      "Health Insurance Automation",
+      "Consumer Scale"
+    ],
+    "tags": [
+      "Node.js",
+      "React",
+      "Python",
+      "TypeScript",
+      "MySQL",
+      "AWS",
+      "Microservices",
+      "Workflow Automation"
+    ],
+    "public_email_pattern": "first.last@pristyncare.com (pattern/demo only — never real outreach)",
+    "source_note": "Pristyn Care site & Peak XV / Tiger Global announcements"
+  },
+  {
+    "id": "zeta",
+    "company_name": "Zeta",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "hq_city": "Bengaluru",
+    "website": "https://www.zeta.tech",
+    "what_they_build": "Cloud-native modern banking and credit card processing stack (Tachyon) enabling banks to launch digital financial products via APIs.",
+    "founder_name": "Bhavin Turakhia",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "Serial deep-tech entrepreneur (Directi, Flock, Radix, Titan) building globally scalable, API-first core banking and payments infrastructure.",
+    "founder_education": [
+      "Sydenham College, Mumbai"
+    ],
+    "founder_past_companies": [
+      "Directi",
+      "Flock",
+      "CodeChef",
+      "Titan"
+    ],
+    "founder_interests": [
+      "Distributed Systems",
+      "Core Banking APIs",
+      "High-Reliability Architecture",
+      "Developer Platforms",
+      "Product Engineering Culture"
+    ],
+    "tags": [
+      "Java",
+      "Go",
+      "Kubernetes",
+      "Kafka",
+      "PostgreSQL",
+      "Distributed Systems",
+      "TypeScript",
+      "React",
+      "APIs"
+    ],
+    "public_email_pattern": "first.last@zeta.tech (pattern/demo only — never real outreach)",
+    "source_note": "Zeta website & SoftBank / Sodexo public announcements"
+  },
+  {
+    "id": "darwinbox",
+    "company_name": "Darwinbox",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "hq_city": "Hyderabad",
+    "website": "https://darwinbox.com",
+    "what_they_build": "AI-powered enterprise HCM and talent management SaaS serving 900+ global enterprises across hiring, payroll, and workforce analytics.",
+    "founder_name": "Chaitanya Peddi",
+    "founder_role": "Co-Founder & Product Head",
+    "founder_bio": "IIM Lucknow alumnus and product architect scaling mobile-first HR, hiring automation, and AI copilots from Hyderabad to global markets.",
+    "founder_education": [
+      "IIM Lucknow (MBA)",
+      "National Institute of Technology (Engineering)"
+    ],
+    "founder_past_companies": [
+      "EY",
+      "TCS"
+    ],
+    "founder_interests": [
+      "HR Tech & Hiring",
+      "Enterprise SaaS",
+      "AI Workflow Copilots",
+      "Talent Analytics",
+      "Mobile-First Enterprise UX"
+    ],
+    "tags": [
+      "React",
+      "Node.js",
+      "TypeScript",
+      "Python",
+      "AWS",
+      "MongoDB",
+      "Elasticsearch",
+      "LLMs",
+      "SaaS"
+    ],
+    "public_email_pattern": "first.last@darwinbox.com (pattern/demo only — never real outreach)",
+    "source_note": "Darwinbox leadership page & Microsoft / TCV investment releases"
+  },
+  {
+    "id": "setu",
+    "company_name": "Setu",
+    "sector": "Fintech",
+    "stage": "Series A",
+    "hq_city": "Bengaluru",
+    "website": "https://setu.co",
+    "what_they_build": "Open finance and Account Aggregator API infrastructure helping developers embed UPI, BBPS, KYC, and financial data flows in minutes.",
+    "founder_name": "Sahil Kini",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "IIT Madras alumnus and former Principal at Aspada who helped build India Stack tooling and developer-friendly fintech APIs.",
+    "founder_education": [
+      "IIT Madras (B.Tech & M.Tech)"
+    ],
+    "founder_past_companies": [
+      "Aspada Investments",
+      "iSPIRT (India Stack)",
+      "McKinsey & Company"
+    ],
+    "founder_interests": [
+      "India Stack & DPI",
+      "Developer APIs",
+      "Open Finance",
+      "Fintech Infrastructure",
+      "Clean Documentation"
+    ],
+    "tags": [
+      "Go",
+      "Python",
+      "TypeScript",
+      "Next.js",
+      "PostgreSQL",
+      "REST APIs",
+      "Kubernetes",
+      "Fintech",
+      "Developer Tools"
+    ],
+    "public_email_pattern": "first@setu.co (pattern/demo only — never real outreach)",
+    "source_note": "Setu developer docs & Pine Labs acquisition coverage"
+  },
+  {
+    "id": "pixxel",
+    "company_name": "Pixxel",
+    "sector": "AI",
+    "stage": "Series B",
+    "hq_city": "Bengaluru",
+    "website": "https://www.pixxel.space",
+    "what_they_build": "Hyperspectral earth-imaging satellite constellation and Aurora AI geospatial analytics platform for climate, agriculture, and energy.",
+    "founder_name": "Awais Ahmed",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "BITS Pilani alumnus who founded Hyperloop India before building a global space-tech and geospatial AI company out of Bengaluru.",
+    "founder_education": [
+      "BITS Pilani (M.Sc Mathematics)"
+    ],
+    "founder_past_companies": [
+      "Hyperloop India",
+      "MIT Media Lab (Visiting)"
+    ],
+    "founder_interests": [
+      "Deep Tech",
+      "Computer Vision & Geospatial AI",
+      "Data Visualization",
+      "Climate Tech",
+      "Full-Stack Platforms"
+    ],
+    "tags": [
+      "Python",
+      "PyTorch",
+      "Computer Vision",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "AWS",
+      "Kubernetes",
+      "Geospatial"
+    ],
+    "public_email_pattern": "first@pixxel.space (pattern/demo only — never real outreach)",
+    "source_note": "Pixxel official site & Google / Radical Ventures announcements"
+  },
+  {
+    "id": "neysa",
+    "company_name": "Neysa",
+    "sector": "AI",
+    "stage": "Series A",
+    "hq_city": "Mumbai",
+    "website": "https://neysa.ai",
+    "what_they_build": "AI acceleration cloud and managed GPU orchestration platform designed for Indian enterprises training and serving production AI workloads.",
+    "founder_name": "Sharad Sanghi",
+    "founder_role": "Co-Founder & CEO",
+    "founder_bio": "Infrastructure pioneer who founded Netmagic (acquired by NTT) and now builds sovereign GPU cloud and MLOps tooling at Neysa.",
+    "founder_education": [
+      "IIT Bombay (B.Tech Electrical Engineering)",
+      "Columbia University (MS Electrical Engineering)"
+    ],
+    "founder_past_companies": [
+      "Netmagic Solutions",
+      "NTT Global Data Centers",
+      "Unified Cloud"
+    ],
+    "founder_interests": [
+      "AI Cloud Infrastructure",
+      "GPU Orchestration",
+      "MLOps",
+      "Enterprise AI Adoption",
+      "Distributed Systems"
+    ],
+    "tags": [
+      "Kubernetes",
+      "Python",
+      "Go",
+      "MLOps",
+      "PyTorch",
+      "vLLM",
+      "Next.js",
+      "TypeScript",
+      "Cloud Infrastructure"
+    ],
+    "public_email_pattern": "first.last@neysa.ai (pattern/demo only — never real outreach)",
+    "source_note": "Neysa site & Matrix / Nexus Venture Partners announcements"
+  }
+]

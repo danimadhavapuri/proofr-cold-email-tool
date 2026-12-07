@@ -33,6 +33,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# runtime local outreach state
+/data/outreach_store.json
+
 # vercel
 .vercel
 
